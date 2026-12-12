@@ -1,0 +1,1680 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La 28 | Tu Tienda de Abarrotes y Miscelánea en Col. 28 de Mayo</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter y Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            emerald: '#059669',
+                            darkEmerald: '#047857',
+                            lightEmerald: '#ECFDF5',
+                            terracotta: '#EA580C',
+                            darkTerracotta: '#C2410C',
+                            amber: '#F59E0B',
+                            cream: '#FAFAF9',
+                            navy: '#0F172A'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-brand-cream text-slate-800 antialiased selection:bg-brand-emerald selection:text-white">
+
+    <!-- ==================== BARRA DE AVISO SUPERIOR ==================== -->
+    <div class="bg-brand-navy text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-4">
+            <span class="inline-flex items-center gap-1.5 text-amber-400 font-semibold">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Abierto hoy de 7:00 AM a 10:00 PM
+            </span>
+            <span class="hidden sm:inline text-slate-500">|</span>
+            <span>🚚 ¡Envío GRATIS en toda la Col. 28 de Mayo en compras mayores a $150 MXN!</span>
+        </div>
+    </div>
+
+    <!-- ==================== BARRA DE NAVEGACIÓN (HEADER) ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                
+                <!-- Logo "La 28" -->
+                <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-brand-emerald to-teal-700 text-white flex items-center justify-center shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all">
+                        <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight">28</span>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-xl sm:text-2xl text-brand-navy tracking-tight block leading-none">La 28</span>
+                        <span class="text-[11px] sm:text-xs font-medium text-brand-emerald tracking-wide uppercase">Abarrotes y Más</span>
+                    </div>
+                </a>
+
+                <!-- Enlaces de Navegación Desktop -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-sm font-semibold text-slate-700 hover:text-brand-emerald transition-colors">Inicio</a>
+                    <a href="#ofertas" class="text-sm font-semibold text-slate-700 hover:text-brand-terracotta transition-colors flex items-center gap-1">
+                        <span>Ofertas</span>
+                        <span class="bg-orange-100 text-brand-terracotta text-[10px] font-bold px-2 py-0.5 rounded-full">HOY</span>
+                    </a>
+                    <a href="#catalogo" class="text-sm font-semibold text-slate-700 hover:text-brand-emerald transition-colors">Catálogo</a>
+                    <a href="#nosotros" class="text-sm font-semibold text-slate-700 hover:text-brand-emerald transition-colors">Nosotros y Servicios</a>
+                    <a href="#contacto" class="text-sm font-semibold text-slate-700 hover:text-brand-emerald transition-colors">Contacto</a>
+                </nav>
+
+                <!-- Acciones: Botón Carrito & Menú Móvil -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button id="open-cart-btn" onclick="toggleCart(true)" class="relative inline-flex items-center gap-2.5 bg-brand-emerald hover:bg-brand-darkEmerald text-white px-4 py-2.5 sm:px-5 sm:py-3 rounded-2xl font-semibold text-sm shadow-md hover:shadow-lg transition-all active:scale-95">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                        <span class="hidden sm:inline">Mi Pedido</span>
+                        <span id="header-cart-total" class="hidden lg:inline font-bold text-emerald-100 border-l border-emerald-400/50 pl-2">$0.00</span>
+                        <span id="cart-badge" class="bg-brand-terracotta text-white text-xs font-extrabold w-6 h-6 rounded-full flex items-center justify-center shadow-sm">0</span>
+                    </button>
+
+                    <!-- Botón Menú Hamburguesa (Móvil) -->
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menú" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none transition-colors">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-6 space-y-2 shadow-xl">
+            <a href="#inicio" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-lightEmerald hover:text-brand-emerald">Inicio</a>
+            <a href="#ofertas" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-brand-terracotta hover:bg-orange-50">🔥 Ofertas del Día</a>
+            <a href="#catalogo" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-lightEmerald hover:text-brand-emerald">Catálogo Completo</a>
+            <a href="#nosotros" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-lightEmerald hover:text-brand-emerald">Nosotros y Servicios</a>
+            <a href="#contacto" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-lightEmerald hover:text-brand-emerald">Ubicación y Contacto</a>
+        </div>
+    </header>
+
+    <!-- ==================== SECCIÓN HERO ==================== -->
+    <section id="inicio" class="relative overflow-hidden bg-gradient-to-br from-emerald-950 via-brand-navy to-slate-900 text-white py-14 sm:py-20 lg:py-24">
+        <div class="absolute inset-0 opacity-15 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-emerald blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-brand-terracotta blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Texto Principal -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 px-4 py-1.5 rounded-full text-emerald-300 text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        Tu tienda de confianza en Colonia 28 de Mayo, Hgo.
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.12]">
+                        Todo lo que necesitas, <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-amber-300">cerca de ti</span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg lg:text-xl max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        En <strong class="text-white">La 28</strong> encuentras la despensa completa, frutas y verduras frescas del día, cremería, bebidas frías y pan recién horneado. ¡Arma tu pedido aquí y recíbelo por correo y en la puerta de tu casa!
+                    </p>
+
+                    <!-- Botones de Acción -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#catalogo" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-emerald hover:bg-emerald-500 text-white font-bold px-7 py-4 rounded-2xl shadow-lg shadow-emerald-950/50 transition-all hover:-translate-y-0.5 text-base">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                            Explorar Catálogo
+                        </a>
+                        <a href="#ofertas" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-terracotta hover:bg-orange-500 text-white font-bold px-7 py-4 rounded-2xl shadow-lg shadow-orange-950/40 transition-all hover:-translate-y-0.5 text-base">
+                            <span>🔥 Ver Ofertas del Día</span>
+                        </a>
+                    </div>
+
+                    <!-- Indicadores rápidos -->
+                    <div class="grid grid-cols-3 gap-4 pt-4 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-display font-bold text-xl sm:text-2xl text-amber-400">7am - 10pm</p>
+                            <p class="text-xs text-slate-400">Lunes a Domingo</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-bold text-xl sm:text-2xl text-emerald-400">25 min</p>
+                            <p class="text-xs text-slate-400">Entrega en la colonia</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-bold text-xl sm:text-2xl text-white">Gratis</p>
+                            <p class="text-xs text-slate-400">Envío desde $150 MXN</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Visual Destacada Hero -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="absolute -top-4 -right-4 bg-brand-amber text-brand-navy font-extrabold text-xs uppercase tracking-wider px-4 py-2 rounded-2xl shadow-lg transform rotate-3">
+                            ¡Pedidos Directos!
+                        </div>
+                        
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 border border-emerald-400/30 flex items-center justify-center text-3xl">
+                                🛒
+                            </div>
+                            <div>
+                                <h2 class="font-display font-bold text-xl text-white">¿Cómo pedir en La 28?</h2>
+                                <p class="text-sm text-emerald-200">Rápido, fácil y directo a nuestro correo</p>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-4 text-sm sm:text-base">
+                            <li class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <span class="w-7 h-7 rounded-full bg-brand-emerald text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                                <div>
+                                    <p class="font-semibold text-white">Elige tus productos</p>
+                                    <p class="text-xs text-slate-300">Selecciona cantidades en el catálogo y agrégalas a tu carrito.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <span class="w-7 h-7 rounded-full bg-brand-emerald text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                                <div>
+                                    <p class="font-semibold text-white">Completa tus datos de entrega</p>
+                                    <p class="text-xs text-slate-300">Recibimos tu pedido al instante con folio único en nuestro correo.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <span class="w-7 h-7 rounded-full bg-brand-terracotta text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                                <div>
+                                    <p class="font-semibold text-white">Recibe y paga al entregar</p>
+                                    <p class="text-xs text-slate-300">Aceptamos efectivo, transferencia SPEI o pago con tarjeta.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== OFERTAS DEL DÍA ==================== -->
+    <section id="ofertas" class="py-14 sm:py-16 bg-gradient-to-b from-orange-50/80 to-brand-cream border-b border-orange-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 text-brand-terracotta font-bold text-xs uppercase tracking-wider bg-orange-100 px-3 py-1 rounded-full mb-2">
+                        🔥 Solo por hoy en La 28
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">Ofertas del Día</h2>
+                </div>
+                <p class="text-slate-600 text-sm sm:text-base max-w-md">
+                    Aprovecha nuestros precios especiales en básicos de la despensa y productos frescos de temporada.
+                </p>
+            </div>
+
+            <!-- Grid de Ofertas Destacadas -->
+            <div id="offers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Se renderiza dinámicamente al cargar -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CATÁLOGO COMPLETO DE PRODUCTOS ==================== -->
+    <section id="catalogo" class="py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado y Buscador -->
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
+                <div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">Catálogo Completo</h2>
+                    <p class="text-slate-600 mt-1">Filtra por departamento o busca cualquier producto de nuestra tienda.</p>
+                </div>
+
+                <!-- Barra de Búsqueda -->
+                <div class="relative w-full lg:w-96">
+                    <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                    <input type="text" id="search-input" oninput="filterProducts()" placeholder="Buscar huevo, leche, aguacate, pan, jabón..." class="w-full pl-11 pr-10 py-3.5 bg-white border border-slate-200 rounded-2xl text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-emerald focus:border-brand-emerald transition-all">
+                    <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-400 hover:text-slate-600">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pestañas de Categorías -->
+            <div id="category-filters" class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-4 mb-8">
+                <!-- Botones generados por JS -->
+            </div>
+
+            <!-- Contador de resultados -->
+            <div class="flex items-center justify-between mb-6 text-sm text-slate-500">
+                <p id="results-count" class="font-medium">Cargando catálogo...</p>
+                <span class="text-xs bg-slate-100 text-slate-600 px-3 py-1 rounded-full font-medium">Precios en Pesos Mexicanos (MXN)</span>
+            </div>
+
+            <!-- Grid de Productos -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Productos renderizados dinámicamente -->
+            </div>
+
+            <!-- Estado vacío cuando no hay coincidencias -->
+            <div id="empty-search-state" class="hidden text-center py-16 bg-white rounded-3xl border border-slate-200/80 shadow-sm">
+                <div class="text-5xl mb-3">🔍</div>
+                <h3 class="font-display font-bold text-xl text-brand-navy">No encontramos ese producto</h3>
+                <p class="text-slate-500 text-sm mt-1 max-w-md mx-auto">Intenta con otra palabra o envíanos una consulta abajo, ¡seguro lo tenemos en tienda!</p>
+                <button onclick="resetFilters()" class="mt-5 inline-flex items-center gap-2 bg-brand-emerald text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-brand-darkEmerald transition-colors text-sm">
+                    Ver todos los productos
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== SOBRE NOSOTROS Y SERVICIOS EXTRA ==================== -->
+    <section id="nosotros" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="inline-block text-brand-emerald font-bold text-xs uppercase tracking-wider bg-brand-lightEmerald px-3.5 py-1.5 rounded-full">
+                        Orgullo de nuestra colonia
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy leading-tight">
+                        Más que una tienda, somos tus vecinos en la <span class="text-brand-emerald">28 de Mayo</span>
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        En <strong>La 28</strong> nacimos con una misión sencilla: ofrecer a las familias de nuestra colonia productos frescos, surtido completo y una atención amable y honesta todos los días del año.
+                    </p>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Seleccionamos cada mañana nuestras frutas y verduras, cuidamos la cadena de frío en lácteos y salchichonería, y mantenemos precios justos para cuidar tu economía familiar.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-brand-cream border border-slate-100">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-brand-emerald flex items-center justify-center shrink-0 font-bold text-lg">🥬</div>
+                            <div>
+                                <h4 class="font-bold text-brand-navy text-sm">Frescura Diaria</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">Fruta, verdura y pan recién surtidos cada mañana.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-brand-cream border border-slate-100">
+                            <div class="w-10 h-10 rounded-xl bg-orange-100 text-brand-terracotta flex items-center justify-center shrink-0 font-bold text-lg">🤝</div>
+                            <div>
+                                <h4 class="font-bold text-brand-navy text-sm">Trato Cercano</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">Te atendemos con gusto y pesamos kilos completos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Servicios Extra -->
+                <div class="lg:col-span-6">
+                    <div class="bg-gradient-to-br from-brand-navy to-slate-800 text-white rounded-3xl p-7 sm:p-9 shadow-xl">
+                        <h3 class="font-display font-bold text-2xl mb-2">Servicios Extra en Tienda</h3>
+                        <p class="text-slate-300 text-sm mb-6">Ahorra tiempo y vueltas realizando tus pagos y recargas en un solo lugar:</p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-white/10 backdrop-blur-sm border border-white/10 p-4 rounded-2xl">
+                                <div class="text-2xl mb-2">📱</div>
+                                <h4 class="font-bold text-base text-white">Recargas Telefónicas</h4>
+                                <p class="text-xs text-slate-300 mt-1">Telcel, AT&T, Movistar, Unefon y paquetes de internet al instante.</p>
+                            </div>
+
+                            <div class="bg-white/10 backdrop-blur-sm border border-white/10 p-4 rounded-2xl">
+                                <div class="text-2xl mb-2">🧾</div>
+                                <h4 class="font-bold text-base text-white">Pago de Servicios</h4>
+                                <p class="text-xs text-slate-300 mt-1">Luz (CFE), agua, teléfono, cable e internet sin hacer largas filas.</p>
+                            </div>
+
+                            <div class="bg-white/10 backdrop-blur-sm border border-white/10 p-4 rounded-2xl">
+                                <div class="text-2xl mb-2">🛵</div>
+                                <h4 class="font-bold text-base text-white">Envío a Domicilio</h4>
+                                <p class="text-xs text-slate-300 mt-1">Entrega rápida en toda la Col. 28 de Mayo y calles aledañas.</p>
+                            </div>
+
+                            <div class="bg-white/10 backdrop-blur-sm border border-white/10 p-4 rounded-2xl">
+                                <div class="text-2xl mb-2">💳</div>
+                                <h4 class="font-bold text-base text-white">Múltiples Pagos</h4>
+                                <p class="text-xs text-slate-300 mt-1">Aceptamos efectivo, transferencias SPEI y tarjetas de débito/crédito.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== UBICACIÓN Y CONTACTO ==================== -->
+    <section id="contacto" class="py-16 sm:py-20 bg-brand-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-terracotta font-bold text-xs uppercase tracking-wider">Visítanos o escríbenos</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-1">Ubicación y Contacto</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">Estamos en el corazón de la Colonia 28 de Mayo, Hgo., listos para atenderte.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                <!-- Información de Contacto y Horarios -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-6">
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-lightEmerald text-brand-emerald flex items-center justify-center shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-brand-navy text-base">Dirección de Referencia</h3>
+                                <p class="text-sm text-slate-600 mt-1">Av. Principal #28, esquina con Calle Hidalgo, Col. 28 de Mayo, Hgo., México.</p>
+                                <p class="text-xs text-brand-emerald font-medium mt-1">Frente al parque / parada de transporte</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-orange-50 text-brand-terracotta flex items-center justify-center shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-brand-navy text-base">Horario de Atención</h3>
+                                <p class="text-sm text-slate-600 mt-1"><strong>Lunes a Sábado:</strong> 7:00 AM – 10:00 PM</p>
+                                <p class="text-sm text-slate-600"><strong>Domingos y Festivos:</strong> 8:00 AM – 9:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-brand-navy text-base">Teléfono y WhatsApp</h3>
+                                <p class="text-sm text-slate-600 mt-1">+52 (771) 123-4567</p>
+                                <a href="https://wa.me/527711234567" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-brand-emerald hover:underline mt-1">
+                                    Enviar mensaje directo →
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Mapa Visual Representativo -->
+                    <div class="bg-emerald-900 text-white rounded-3xl p-6 relative overflow-hidden shadow-md">
+                        <div class="relative z-10 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs uppercase tracking-wider text-emerald-300 font-bold">Cobertura Local</span>
+                                <h4 class="font-display font-bold text-lg mt-0.5">Colonia 28 de Mayo, Hgo.</h4>
+                                <p class="text-xs text-emerald-100 mt-1">Entregas rápidas en toda la zona.</p>
+                            </div>
+                            <a href="https://maps.google.com/?q=Colonia+28+de+Mayo+Hidalgo" target="_blank" rel="noopener noreferrer" class="bg-white text-brand-navy hover:bg-emerald-50 font-bold text-xs px-4 py-2.5 rounded-xl shadow transition-colors shrink-0">
+                                Abrir Mapa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario de Contacto / Pedido Especial -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm">
+                        <h3 class="font-display font-bold text-2xl text-brand-navy mb-2">¿Buscas algún producto especial?</h3>
+                        <p class="text-slate-600 text-sm mb-6">Déjanos un mensaje para cotizar pedidos grandes, apartar productos o enviarnos tus sugerencias. Te llegará directo a nuestro correo.</p>
+
+                        <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="contact-name" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Tu Nombre *</label>
+                                    <input type="text" id="contact-name" required placeholder="Ej. María González" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-emerald">
+                                </div>
+                                <div>
+                                    <label for="contact-phone" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Teléfono / WhatsApp *</label>
+                                    <input type="tel" id="contact-phone" required placeholder="Ej. 771 123 4567" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-emerald">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="contact-subject" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Motivo</label>
+                                <select id="contact-subject" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-emerald">
+                                    <option value="Cotización / Pedido especial">Cotización o pedido especial</option>
+                                    <option value="Disponibilidad de producto">Preguntar por un producto</option>
+                                    <option value="Sugerencia o comentario">Sugerencia o comentario</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="contact-message" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Tu Mensaje *</label>
+                                <textarea id="contact-message" rows="4" required placeholder="Escribe aquí lo que necesitas..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-emerald"></textarea>
+                            </div>
+
+                            <button type="submit" id="contact-submit-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-navy hover:bg-slate-800 disabled:opacity-60 text-white font-bold px-8 py-3.5 rounded-2xl shadow-md transition-all text-sm">
+                                <span id="contact-submit-text">Enviar Mensaje por Correo</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PIE DE PÁGINA (FOOTER) ==================== -->
+    <footer class="bg-brand-navy text-slate-300 pt-14 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-slate-800">
+                
+                <!-- Columna 1: Marca -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-brand-emerald text-white flex items-center justify-center font-display font-extrabold text-xl">28</div>
+                        <div>
+                            <span class="font-display font-extrabold text-xl text-white block leading-none">La 28</span>
+                            <span class="text-[11px] text-emerald-400 uppercase tracking-wider font-semibold">Abarrotes y Miscelánea</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Tu tienda de confianza en la Colonia 28 de Mayo, Hgo. Calidad, frescura y buenos precios todos los días para tu hogar.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces Rápidos -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Navegación</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#inicio" class="hover:text-emerald-400 transition-colors">Inicio</a></li>
+                        <li><a href="#ofertas" class="hover:text-emerald-400 transition-colors">Ofertas del Día</a></li>
+                        <li><a href="#catalogo" class="hover:text-emerald-400 transition-colors">Catálogo de Productos</a></li>
+                        <li><a href="#nosotros" class="hover:text-emerald-400 transition-colors">Nosotros y Servicios</a></li>
+                        <li><a href="#contacto" class="hover:text-emerald-400 transition-colors">Ubicación y Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Departamentos -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Departamentos</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#catalogo" onclick="setCategory('Abarrotes')" class="hover:text-emerald-400 transition-colors">Abarrotes y Despensa</a></li>
+                        <li><a href="#catalogo" onclick="setCategory('Frutas y Verduras')" class="hover:text-emerald-400 transition-colors">Frutas y Verduras</a></li>
+                        <li><a href="#catalogo" onclick="setCategory('Lácteos y Salchichonería')" class="hover:text-emerald-400 transition-colors">Lácteos y Salchichonería</a></li>
+                        <li><a href="#catalogo" onclick="setCategory('Bebidas')" class="hover:text-emerald-400 transition-colors">Bebidas y Refrescos</a></li>
+                        <li><a href="#catalogo" onclick="setCategory('Limpieza y Hogar')" class="hover:text-emerald-400 transition-colors">Limpieza y Hogar</a></li>
+                        <li><a href="#catalogo" onclick="setCategory('Panadería y Snacks')" class="hover:text-emerald-400 transition-colors">Panadería y Snacks</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Contacto Directo -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Pedidos Express</h4>
+                    <p class="text-sm text-slate-400 mb-4">Arma tu lista en el carrito y envíanos tu pedido directo o por WhatsApp.</p>
+                    <button onclick="toggleCart(true)" class="inline-flex items-center gap-2 bg-brand-emerald hover:bg-emerald-500 text-white font-bold text-xs px-4 py-3 rounded-xl transition-colors">
+                        <span>Abrir Mi Carrito</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>© 2026 Tienda "La 28" - Colonia 28 de Mayo, Hgo., México. Todos los derechos reservados.</p>
+                <p>Precios sujetos a disponibilidad en tienda. Moneda Nacional (MXN).</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOTÓN FLOTANTE DE CARRITO MÓVIL ==================== -->
+    <button onclick="toggleCart(true)" aria-label="Ver carrito de compras" class="fixed bottom-5 right-5 z-30 md:hidden inline-flex items-center gap-2 bg-brand-emerald hover:bg-brand-darkEmerald text-white px-4 py-3.5 rounded-full shadow-2xl shadow-emerald-950/40 font-bold text-sm active:scale-95 transition-transform">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+        </svg>
+        <span id="floating-cart-count" class="bg-brand-terracotta text-white text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+    </button>
+
+    <!-- ==================== CARRITO DE COMPRAS LATERAL (DRAWER) ==================== -->
+    <div id="cart-drawer-backdrop" onclick="toggleCart(false)" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+    
+    <aside id="cart-drawer" aria-label="Carrito de compras" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col">
+        
+        <!-- Header del Carrito -->
+        <div class="px-6 py-4 bg-brand-navy text-white flex items-center justify-between shrink-0">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-brand-emerald flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                </div>
+                <div>
+                    <h2 class="font-display font-bold text-lg leading-tight">Tu Pedido en La 28</h2>
+                    <p id="cart-items-subtitle" class="text-xs text-emerald-300">0 artículos seleccionados</p>
+                </div>
+            </div>
+            <button onclick="toggleCart(false)" aria-label="Cerrar carrito" class="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+        </div>
+
+        <!-- Barra de progreso para envío gratis -->
+        <div id="free-shipping-bar" class="bg-brand-lightEmerald px-6 py-2.5 border-b border-emerald-100 text-xs shrink-0">
+            <p id="free-shipping-text" class="font-semibold text-brand-darkEmerald mb-1.5">Agrega $150.00 MXN para envío GRATIS en la colonia</p>
+            <div class="w-full bg-emerald-200/70 rounded-full h-2 overflow-hidden">
+                <div id="free-shipping-progress" class="bg-brand-emerald h-2 rounded-full transition-all duration-300" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <!-- Lista de Productos en el Carrito -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3">
+            <!-- Renderizado dinámico -->
+        </div>
+
+        <!-- Footer del Carrito (Formulario Checkout + Resumen de Total) -->
+        <div id="cart-footer" class="border-t border-slate-200 bg-slate-50 p-5 space-y-3 shrink-0 hidden max-h-[62vh] overflow-y-auto">
+            
+            <form id="checkout-form" onsubmit="submitOrderEmail(event)" class="space-y-2.5">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Datos para entregar tu pedido</p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <input type="text" id="order-customer-name" required placeholder="Tu nombre completo *" class="px-3 py-2.5 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-brand-emerald">
+                    <input type="tel" id="order-customer-phone" required placeholder="Teléfono / WhatsApp *" class="px-3 py-2.5 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-brand-emerald">
+                </div>
+
+                <input type="text" id="order-address" required placeholder="Calle y número en Col. 28 de Mayo *" class="w-full px-3 py-2.5 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-brand-emerald">
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <select id="order-payment-method" class="px-3 py-2.5 bg-white border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-emerald">
+                        <option value="Efectivo al entregar">💵 Efectivo al entregar</option>
+                        <option value="Transferencia SPEI">📱 Transferencia al entregar</option>
+                        <option value="Tarjeta al entregar">💳 Tarjeta al entregar</option>
+                    </select>
+                    <input type="text" id="order-notes" placeholder="Notas (ej. cambio de $500...)" class="px-3 py-2.5 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-brand-emerald">
+                </div>
+
+                <!-- Desglose de Total -->
+                <div class="space-y-1 pt-2 border-t border-slate-200/80">
+                    <div class="flex justify-between text-xs text-slate-500">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">$0.00 MXN</span>
+                    </div>
+                    <div class="flex justify-between text-xs text-slate-500">
+                        <span>Envío (Col. 28 de Mayo)</span>
+                        <span id="cart-shipping" class="font-semibold text-brand-emerald">$15.00 MXN</span>
+                    </div>
+                    <div class="flex justify-between items-baseline pt-1">
+                        <span class="font-bold text-slate-800 text-base">Total Estimado:</span>
+                        <span id="cart-total" class="font-display font-extrabold text-2xl text-brand-navy">$0.00 MXN</span>
+                    </div>
+                </div>
+
+                <!-- Botones de Acción del Pedido -->
+                <div class="space-y-2 pt-1">
+                    <button type="submit" id="submit-email-btn" class="w-full flex items-center justify-center gap-2 bg-brand-emerald hover:bg-brand-darkEmerald disabled:opacity-60 disabled:cursor-not-allowed text-white font-bold py-3.5 px-4 rounded-2xl shadow-lg shadow-emerald-600/20 transition-all text-sm">
+                        <svg id="submit-email-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        <svg id="submit-email-spinner" class="w-5 h-5 animate-spin hidden" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                        <span id="submit-email-text">Enviar Pedido por Correo</span>
+                    </button>
+                    
+                    <div class="grid grid-cols-2 gap-2">
+                        <button type="button" onclick="sendOrderWhatsApp()" class="flex items-center justify-center gap-1.5 bg-brand-navy hover:bg-slate-800 text-white font-semibold py-2.5 px-3 rounded-xl text-xs transition-colors">
+                            <svg class="w-4 h-4 fill-current text-emerald-400" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                            <span>Respaldo WhatsApp</span>
+                        </button>
+                        <button type="button" onclick="clearCart()" class="bg-white border border-slate-200 hover:bg-red-50 hover:text-red-600 hover:border-red-200 text-slate-600 font-semibold py-2.5 px-3 rounded-xl text-xs transition-colors">
+                            Vaciar Carrito
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+        </div>
+    </aside>
+
+    <!-- ==================== MODAL DE CONFIRMACIÓN / MENSAJES ==================== -->
+    <div id="custom-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl transform transition-all text-center space-y-4">
+            <div id="modal-icon" class="w-16 h-16 rounded-full bg-emerald-100 text-brand-emerald flex items-center justify-center mx-auto text-3xl">
+                ✅
+            </div>
+            <h3 id="modal-title" class="font-display font-extrabold text-2xl text-brand-navy">¡Pedido Registrado!</h3>
+            <p id="modal-body" class="text-slate-600 text-sm leading-relaxed">Tu pedido ha sido enviado.</p>
+            
+            <div id="modal-order-preview" class="hidden text-left bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-xs text-slate-700 font-mono whitespace-pre-wrap max-h-44 overflow-y-auto"></div>
+
+            <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+                <button id="modal-copy-btn" onclick="copyOrderText()" class="hidden flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl text-sm transition-colors">
+                    Copiar Resumen
+                </button>
+                <button id="modal-whatsapp-btn" onclick="openLastOrderWhatsApp()" class="hidden flex-1 bg-brand-navy hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-xl text-sm transition-colors">
+                    Enviar por WhatsApp
+                </button>
+                <button onclick="closeModal()" class="flex-1 bg-brand-emerald hover:bg-brand-darkEmerald text-white font-bold py-3 px-4 rounded-xl text-sm transition-colors">
+                    Listo
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== NOTIFICACIÓN TOAST FLOTANTE ==================== -->
+    <div id="toast-notification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-brand-navy text-white px-5 py-3 rounded-2xl shadow-xl flex items-center gap-3 text-sm font-medium opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
+        <span class="w-6 h-6 rounded-full bg-brand-emerald flex items-center justify-center text-xs">✓</span>
+        <span id="toast-message">Producto agregado al pedido</span>
+    </div>
+
+    <!-- ==================== JAVASCRIPT (CATÁLOGO COMPLETO Y LÓGICA) ==================== -->
+    <script>
+        // CONFIGURACIÓN DE LA TIENDA
+        const STORE_CONFIG = {
+            name: "La 28",
+            web3formsAccessKey: "eafbba2d-7ec9-42e9-8d0d-0caa88032771",
+            whatsappNumber: "527711234567",
+            freeShippingThreshold: 150,
+            shippingCost: 15
+        };
+
+        // CATEGORÍAS OFICIALES
+        const CATEGORIES = [
+            { id: "Todos", label: "Todos", icon: "🏪" },
+            { id: "Abarrotes", label: "Abarrotes", icon: "🥫" },
+            { id: "Frutas y Verduras", label: "Frutas y Verduras", icon: "🥑" },
+            { id: "Lácteos y Salchichonería", label: "Lácteos y Salchichonería", icon: "🧀" },
+            { id: "Bebidas", label: "Bebidas", icon: "🥤" },
+            { id: "Limpieza y Hogar", label: "Limpieza y Hogar", icon: "🧼" },
+            { id: "Panadería y Snacks", label: "Panadería y Snacks", icon: "🥐" }
+        ];
+
+        // CATÁLOGO COMPLETO DE 24 PRODUCTOS REALES (EN MXN)
+        const PRODUCTS = [
+            // --- OFERTAS DEL DÍA (4 productos destacados) ---
+            {
+                id: 1,
+                name: "Huevo Blanco San Juan (1 Kg)",
+                category: "Abarrotes",
+                price: 38.00,
+                oldPrice: 46.00,
+                unit: "1 kg (aprox. 16 pzas)",
+                description: "Huevo blanco fresco de granja, kilo completo.",
+                emoji: "🥚",
+                badge: "Ahorra $8",
+                isOffer: true
+            },
+            {
+                id: 2,
+                name: "Aguacate Hass Fresco",
+                category: "Frutas y Verduras",
+                price: 49.00,
+                oldPrice: 64.00,
+                unit: "1 kg",
+                description: "Aguacate cremoso seleccionado de primera calidad.",
+                emoji: "🥑",
+                badge: "Súper Oferta",
+                isOffer: true
+            },
+            {
+                id: 3,
+                name: "Leche Entera Alpura Clásica",
+                category: "Lácteos y Salchichonería",
+                price: 25.50,
+                oldPrice: 29.00,
+                unit: "1 Litro",
+                description: "Leche entera ultrapasteurizada adicionada con vitaminas.",
+                emoji: "🥛",
+                badge: "Oferta Hoy",
+                isOffer: true
+            },
+            {
+                id: 4,
+                name: "Aceite Vegetal Nutrioli",
+                category: "Abarrotes",
+                price: 39.00,
+                oldPrice: 45.00,
+                unit: "Botella 850 ml",
+                description: "Aceite puro de soya ideal para cocinar saludable.",
+                emoji: "🌻",
+                badge: "Precio Especial",
+                isOffer: true
+            },
+
+            // --- ABARROTES ---
+            {
+                id: 5,
+                name: "Frijol Negro Querétaro",
+                category: "Abarrotes",
+                price: 34.00,
+                unit: "Bolsa 1 kg",
+                description: "Frijol negro limpio de cocción rápida y gran sabor.",
+                emoji: "🫘",
+                isOffer: false
+            },
+            {
+                id: 6,
+                name: "Arroz Súper Extra Verde Valle",
+                category: "Abarrotes",
+                price: 28.00,
+                unit: "Bolsa 900 g",
+                description: "Arroz grano largo entero que no se bate.",
+                emoji: "🍚",
+                isOffer: false
+            },
+            {
+                id: 7,
+                name: "Azúcar Estándar Morena",
+                category: "Abarrotes",
+                price: 29.00,
+                unit: "Bolsa 1 kg",
+                description: "Azúcar de caña natural para endulzar tus bebidas.",
+                emoji: "🍯",
+                isOffer: false
+            },
+            {
+                id: 8,
+                name: "Atún Dolores en Agua",
+                category: "Abarrotes",
+                price: 21.50,
+                unit: "Lata 140 g",
+                description: "Lomo de atún aleta amarilla en agua.",
+                emoji: "🐟",
+                isOffer: false
+            },
+            {
+                id: 9,
+                name: "Pasta para Sopa La Moderna",
+                category: "Abarrotes",
+                price: 11.00,
+                unit: "Paquete 200 g (Fideo/Codito)",
+                description: "Pasta de sémola de trigo duro enriquecida.",
+                emoji: "🍝",
+                isOffer: false
+            },
+
+            // --- FRUTAS Y VERDURAS ---
+            {
+                id: 10,
+                name: "Jitomate Saladette Rojo",
+                category: "Frutas y Verduras",
+                price: 24.00,
+                unit: "1 kg",
+                description: "Jitomate fresco y firme ideal para salsas y guisos.",
+                emoji: "🍅",
+                isOffer: false
+            },
+            {
+                id: 11,
+                name: "Cebolla Blanca Limpia",
+                category: "Frutas y Verduras",
+                price: 19.00,
+                unit: "1 kg",
+                description: "Cebolla blanca fresca seleccionada del día.",
+                emoji: "🧅",
+                isOffer: false
+            },
+            {
+                id: 12,
+                name: "Plátano Chiapas Maduro",
+                category: "Frutas y Verduras",
+                price: 18.50,
+                unit: "1 kg",
+                description: "Plátano dulce en su punto perfecto.",
+                emoji: "🍌",
+                isOffer: false
+            },
+            {
+                id: 13,
+                name: "Limón con Semilla Jugoso",
+                category: "Frutas y Verduras",
+                price: 26.00,
+                unit: "1 kg",
+                description: "Limón verde fresco con abundante jugo.",
+                emoji: "🍋",
+                isOffer: false
+            },
+
+            // --- LÁCTEOS Y SALCHICHONERÍA ---
+            {
+                id: 14,
+                name: "Queso Oaxaca Fresco (Hebras)",
+                category: "Lácteos y Salchichonería",
+                price: 42.00,
+                unit: "Cuarto (250 g)",
+                description: "Queso para deshebrar artesanal que funde perfecto.",
+                emoji: "🧀",
+                isOffer: false
+            },
+            {
+                id: 15,
+                name: "Jamón de Pierna FUD",
+                category: "Lácteos y Salchichonería",
+                price: 36.00,
+                unit: "Cuarto (250 g)",
+                description: "Rebanadas delgadas frescas de jamón de pierna.",
+                emoji: "🥓",
+                isOffer: false
+            },
+            {
+                id: 16,
+                name: "Crema Ácida Alpura",
+                category: "Lácteos y Salchichonería",
+                price: 24.00,
+                unit: "Bote 200 ml",
+                description: "Crema espesa y cremosa para tus antojitos.",
+                emoji: "🥣",
+                isOffer: false
+            },
+
+            // --- BEBIDAS ---
+            {
+                id: 17,
+                name: "Coca-Cola Original 2.5 L",
+                category: "Bebidas",
+                price: 38.00,
+                unit: "Botella No Retornable",
+                description: "Refresco bien frío listo para la comida familiar.",
+                emoji: "🥤",
+                isOffer: false
+            },
+            {
+                id: 18,
+                name: "Garrafón de Agua Purificada",
+                category: "Bebidas",
+                price: 22.00,
+                unit: "Llenado 20 Litros",
+                description: "Agua purificada baja en sales (a cambio de envase).",
+                emoji: "💧",
+                isOffer: false
+            },
+            {
+                id: 19,
+                name: "Jugo del Valle Naranja 1 L",
+                category: "Bebidas",
+                price: 26.00,
+                unit: "Envase Tetra Pak 1 L",
+                description: "Néctar de naranja refrescante para el desayuno.",
+                emoji: "🧃",
+                isOffer: false
+            },
+
+            // --- LIMPIEZA Y HOGAR ---
+            {
+                id: 20,
+                name: "Papel Higiénico Regio 4 Rollos",
+                category: "Limpieza y Hogar",
+                price: 32.00,
+                unit: "Paquete 4 rollos hojas dobles",
+                description: "Suavidad y resistencia para toda la familia.",
+                emoji: "🧻",
+                isOffer: false
+            },
+            {
+                id: 21,
+                name: "Detergente en Polvo Roma",
+                category: "Limpieza y Hogar",
+                price: 35.00,
+                unit: "Bolsa 1 kg",
+                description: "Detergente multiusos biodegradable para ropa y trastes.",
+                emoji: "🫧",
+                isOffer: false
+            },
+            {
+                id: 22,
+                name: "Cloro Blanqueador Cloralex",
+                category: "Limpieza y Hogar",
+                price: 18.00,
+                unit: "Botella 950 ml",
+                description: "Desinfecta y blanquea superficies y ropa blanca.",
+                emoji: "🧴",
+                isOffer: false
+            },
+
+            // --- PANADERÍA Y SNACKS ---
+            {
+                id: 23,
+                name: "Pan Blanco Bimbo Grande",
+                category: "Panadería y Snacks",
+                price: 46.00,
+                unit: "Paquete 680 g",
+                description: "Pan de caja suave y fresco para sándwiches.",
+                emoji: "🍞",
+                isOffer: false
+            },
+            {
+                id: 24,
+                name: "Pan Dulce Variado del Día",
+                category: "Panadería y Snacks",
+                price: 10.00,
+                unit: "1 Pieza (Concha / Cuernito)",
+                description: "Pan recién horneado de panadería tradicional.",
+                emoji: "🥐",
+                isOffer: false
+            }
+        ];
+
+        // ESTADO DE LA APLICACIÓN
+        let cart = [];
+        let activeCategory = "Todos";
+        let cardQuantities = {}; // Cantidad seleccionada en cada tarjeta antes de agregar
+        let lastGeneratedOrderText = "";
+
+        // FORMATEADOR DE MONEDA EN PESOS MEXICANOS (MXN)
+        function formatMXN(amount) {
+            return new Intl.NumberFormat('es-MX', {
+                style: 'currency',
+                currency: 'MXN',
+                minimumFractionDigits: 2
+            }).format(amount);
+        }
+
+        // PERSISTENCIA EN LOCALSTORAGE
+        function saveCartToStorage() {
+            try {
+                localStorage.setItem('la28_cart_v2', JSON.stringify(cart));
+            } catch (e) {
+                console.warn('No se pudo guardar en localStorage:', e);
+            }
+        }
+
+        function loadCartFromStorage() {
+            try {
+                const saved = localStorage.getItem('la28_cart_v2');
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    if (Array.isArray(parsed)) {
+                        cart = parsed;
+                    }
+                }
+            } catch (e) {
+                cart = [];
+            }
+        }
+
+        // CONTROL DE CANTIDAD EN TARJETA DE PRODUCTO
+        function getCardQty(productId) {
+            return cardQuantities[productId] || 1;
+        }
+
+        function changeCardQty(productId, delta) {
+            const current = getCardQty(productId);
+            const next = Math.max(1, Math.min(50, current + delta));
+            cardQuantities[productId] = next;
+            const qtyLabel = document.getElementById(`card-qty-${productId}`);
+            if (qtyLabel) {
+                qtyLabel.textContent = next;
+            }
+        }
+
+        function addCardProductToCart(productId) {
+            const qty = getCardQty(productId);
+            addToCart(productId, qty);
+            // Reiniciar selector de tarjeta a 1
+            cardQuantities[productId] = 1;
+            const qtyLabel = document.getElementById(`card-qty-${productId}`);
+            if (qtyLabel) {
+                qtyLabel.textContent = "1";
+            }
+        }
+
+        // RENDERIZAR OFERTAS DEL DÍA
+        function renderOffers() {
+            const offersGrid = document.getElementById('offers-grid');
+            if (!offersGrid) return;
+
+            const offers = PRODUCTS.filter(p => p.isOffer);
+
+            offersGrid.innerHTML = offers.map(product => `
+                <div class="bg-white rounded-3xl p-5 border-2 border-orange-200/80 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between relative group">
+                    <span class="absolute top-4 right-4 bg-brand-terracotta text-white text-[11px] font-extrabold uppercase tracking-wide px-3 py-1 rounded-full shadow-sm">
+                        ${product.badge || 'Oferta'}
+                    </span>
+
+                    <div>
+                        <div class="w-16 h-16 rounded-2xl bg-orange-50 flex items-center justify-center text-4xl mb-4 group-hover:scale-110 transition-transform">
+                            ${product.emoji}
+                        </div>
+                        <span class="text-[11px] font-semibold text-brand-emerald uppercase tracking-wider">${product.category}</span>
+                        <h3 class="font-display font-bold text-lg text-brand-navy mt-0.5 leading-snug">${product.name}</h3>
+                        <p class="text-xs text-slate-500 mt-1">${product.unit}</p>
+                        <p class="text-xs text-slate-400 mt-1 line-clamp-2">${product.description}</p>
+                    </div>
+
+                    <div class="mt-5 pt-4 border-t border-slate-100">
+                        <div class="flex items-baseline gap-2 mb-3">
+                            <span class="font-display font-extrabold text-2xl text-brand-terracotta">${formatMXN(product.price)}</span>
+                            ${product.oldPrice ? `<span class="text-xs text-slate-400 line-through">${formatMXN(product.oldPrice)}</span>` : ''}
+                        </div>
+                        <button onclick="addToCart(${product.id}, 1)" class="w-full inline-flex items-center justify-center gap-2 bg-brand-navy hover:bg-brand-emerald text-white font-bold py-3 px-4 rounded-xl transition-colors text-sm active:scale-95">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // RENDERIZAR PESTAÑAS DE CATEGORÍAS
+        function renderCategoryButtons() {
+            const container = document.getElementById('category-filters');
+            if (!container) return;
+
+            container.innerHTML = CATEGORIES.map(cat => {
+                const isActive = activeCategory === cat.id;
+                return `
+                    <button onclick="setCategory('${cat.id}')" class="shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl text-sm font-semibold transition-all ${
+                        isActive 
+                        ? 'bg-brand-emerald text-white shadow-md shadow-emerald-600/20' 
+                        : 'bg-white text-slate-700 border border-slate-200 hover:border-brand-emerald hover:text-brand-emerald'
+                    }">
+                        <span>${cat.icon}</span>
+                        <span>${cat.label}</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function setCategory(category) {
+            activeCategory = category;
+            renderCategoryButtons();
+            renderProducts();
+        }
+
+        // FILTRAR Y RENDERIZAR PRODUCTOS DEL CATÁLOGO
+        function filterProducts() {
+            const searchInput = document.getElementById('search-input');
+            const clearBtn = document.getElementById('clear-search-btn');
+            if (searchInput && clearBtn) {
+                if (searchInput.value.trim().length > 0) {
+                    clearBtn.classList.remove('hidden');
+                } else {
+                    clearBtn.classList.add('hidden');
+                }
+            }
+            renderProducts();
+        }
+
+        function clearSearch() {
+            const searchInput = document.getElementById('search-input');
+            const clearBtn = document.getElementById('clear-search-btn');
+            if (searchInput) searchInput.value = '';
+            if (clearBtn) clearBtn.classList.add('hidden');
+            renderProducts();
+        }
+
+        function resetFilters() {
+            activeCategory = "Todos";
+            clearSearch();
+            renderCategoryButtons();
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('products-grid');
+            const emptyState = document.getElementById('empty-search-state');
+            const resultsCount = document.getElementById('results-count');
+            const searchInput = document.getElementById('search-input');
+            if (!grid) return;
+
+            const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+
+            const filtered = PRODUCTS.filter(product => {
+                const matchesCat = activeCategory === "Todos" || product.category === activeCategory;
+                const matchesQuery = product.name.toLowerCase().includes(query) || 
+                                     product.category.toLowerCase().includes(query) ||
+                                     product.unit.toLowerCase().includes(query) ||
+                                     product.description.toLowerCase().includes(query);
+                return matchesCat && matchesQuery;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                if (emptyState) emptyState.classList.remove('hidden');
+                if (resultsCount) resultsCount.textContent = '0 productos encontrados';
+                return;
+            }
+
+            if (emptyState) emptyState.classList.add('hidden');
+            if (resultsCount) {
+                resultsCount.textContent = `Mostrando ${filtered.length} ${filtered.length === 1 ? 'producto' : 'productos'}${activeCategory !== 'Todos' ? ` en ${activeCategory}` : ''}`;
+            }
+
+            grid.innerHTML = filtered.map(product => {
+                const cartItem = cart.find(item => item.productId === product.id);
+                const qtyInCart = cartItem ? cartItem.quantity : 0;
+                const selectedQty = getCardQty(product.id);
+
+                return `
+                    <div class="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm hover:shadow-lg hover:border-emerald-200 transition-all flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-start justify-between mb-4">
+                                <div class="w-14 h-14 rounded-2xl bg-brand-cream border border-slate-100 flex items-center justify-center text-3xl group-hover:scale-110 transition-transform">
+                                    ${product.emoji}
+                                </div>
+                                ${product.isOffer ? `<span class="bg-orange-100 text-brand-terracotta text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full">${product.badge || 'Oferta'}</span>` : ''}
+                            </div>
+                            <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">${product.category}</span>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-brand-navy mt-0.5 leading-snug">${product.name}</h3>
+                            <p class="text-xs font-medium text-brand-emerald mt-0.5">${product.unit}</p>
+                            <p class="text-xs text-slate-500 mt-1 line-clamp-2">${product.description}</p>
+                        </div>
+
+                        <div class="mt-5 pt-4 border-t border-slate-100 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span class="font-display font-extrabold text-xl text-brand-navy">${formatMXN(product.price)}</span>
+                                    ${product.oldPrice ? `<span class="text-xs text-slate-400 line-through">${formatMXN(product.oldPrice)}</span>` : ''}
+                                </div>
+                                ${qtyInCart > 0 ? `<span class="text-[11px] font-bold text-brand-emerald bg-brand-lightEmerald px-2.5 py-0.5 rounded-full">${qtyInCart} en carrito</span>` : ''}
+                            </div>
+
+                            <!-- Selector de cantidad + Botón Agregar -->
+                            <div class="flex items-center gap-2">
+                                <div class="flex items-center bg-slate-100 rounded-xl p-1 border border-slate-200/80">
+                                    <button type="button" onclick="changeCardQty(${product.id}, -1)" aria-label="Menos" class="w-7 h-7 rounded-lg bg-white text-slate-700 hover:bg-slate-200 font-bold text-sm flex items-center justify-center transition-colors">−</button>
+                                    <span id="card-qty-${product.id}" class="w-7 text-center font-bold text-xs text-brand-navy">${selectedQty}</span>
+                                    <button type="button" onclick="changeCardQty(${product.id}, 1)" aria-label="Más" class="w-7 h-7 rounded-lg bg-white text-slate-700 hover:bg-slate-200 font-bold text-sm flex items-center justify-center transition-colors">+</button>
+                                </div>
+
+                                <button type="button" onclick="addCardProductToCart(${product.id})" class="flex-1 inline-flex items-center justify-center gap-1.5 bg-brand-lightEmerald hover:bg-brand-emerald text-brand-darkEmerald hover:text-white font-bold py-2.5 px-3 rounded-xl transition-all text-xs sm:text-sm active:scale-95">
+                                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                                    <span>Agregar</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // LÓGICA DEL CARRITO DE COMPRAS
+        function addToCart(productId, quantity = 1) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            const existing = cart.find(item => item.productId === productId);
+            if (existing) {
+                existing.quantity += quantity;
+            } else {
+                cart.push({ productId, quantity });
+            }
+
+            saveCartToStorage();
+            updateCartUI();
+            renderProducts();
+            showToast(`Agregaste ${quantity}x "${product.name}"`);
+        }
+
+        function updateQuantity(productId, delta) {
+            const index = cart.findIndex(item => item.productId === productId);
+            if (index === -1) return;
+
+            cart[index].quantity += delta;
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+
+            saveCartToStorage();
+            updateCartUI();
+            renderProducts();
+        }
+
+        function clearCart(silent = false) {
+            cart = [];
+            saveCartToStorage();
+            updateCartUI();
+            renderProducts();
+            if (!silent) {
+                showToast("Carrito vaciado");
+            }
+        }
+
+        function getCartSummary() {
+            let subtotal = 0;
+            let totalItems = 0;
+            const detailedItems = [];
+
+            cart.forEach(item => {
+                const product = PRODUCTS.find(p => p.id === item.productId);
+                if (product) {
+                    const itemTotal = product.price * item.quantity;
+                    subtotal += itemTotal;
+                    totalItems += item.quantity;
+                    detailedItems.push({
+                        ...product,
+                        quantity: item.quantity,
+                        itemTotal
+                    });
+                }
+            });
+
+            const shipping = (subtotal > 0 && subtotal < STORE_CONFIG.freeShippingThreshold) ? STORE_CONFIG.shippingCost : 0;
+            const total = subtotal + shipping;
+
+            return { detailedItems, subtotal, shipping, total, totalItems };
+        }
+
+        function updateCartUI() {
+            const { detailedItems, subtotal, shipping, total, totalItems } = getCartSummary();
+
+            // Badges y contadores
+            const badge = document.getElementById('cart-badge');
+            const floatingCount = document.getElementById('floating-cart-count');
+            const headerTotal = document.getElementById('header-cart-total');
+            const subtitle = document.getElementById('cart-items-subtitle');
+
+            if (badge) badge.textContent = totalItems;
+            if (floatingCount) floatingCount.textContent = totalItems;
+            if (headerTotal) headerTotal.textContent = formatMXN(subtotal);
+            if (subtitle) subtitle.textContent = `${totalItems} ${totalItems === 1 ? 'artículo seleccionado' : 'artículos seleccionados'}`;
+
+            // Barra de envío gratis
+            const freeShippingText = document.getElementById('free-shipping-text');
+            const freeShippingProgress = document.getElementById('free-shipping-progress');
+            if (freeShippingText && freeShippingProgress) {
+                const percentage = Math.min(100, (subtotal / STORE_CONFIG.freeShippingThreshold) * 100);
+                freeShippingProgress.style.width = `${percentage}%`;
+
+                if (subtotal === 0) {
+                    freeShippingText.textContent = `Agrega ${formatMXN(STORE_CONFIG.freeShippingThreshold)} para envío GRATIS en la colonia`;
+                } else if (subtotal < STORE_CONFIG.freeShippingThreshold) {
+                    const missing = STORE_CONFIG.freeShippingThreshold - subtotal;
+                    freeShippingText.textContent = `¡Te faltan ${formatMXN(missing)} para envío GRATIS a domicilio!`;
+                } else {
+                    freeShippingText.textContent = `🎉 ¡Felicidades! Tienes envío GRATIS en Col. 28 de Mayo`;
+                }
+            }
+
+            // Contenedor de items en el drawer
+            const container = document.getElementById('cart-items-container');
+            const footer = document.getElementById('cart-footer');
+            if (!container || !footer) return;
+
+            if (detailedItems.length === 0) {
+                footer.classList.add('hidden');
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
+                        <div class="w-20 h-20 rounded-full bg-slate-100 flex items-center justify-center text-4xl mb-4">🧺</div>
+                        <h3 class="font-display font-bold text-lg text-brand-navy">Tu canasta está vacía</h3>
+                        <p class="text-xs text-slate-500 max-w-xs mt-1 leading-relaxed">
+                            Agrega productos de nuestro catálogo o de las ofertas del día para armar tu pedido.
+                        </p>
+                        <button onclick="toggleCart(false)" class="mt-6 bg-brand-emerald text-white font-bold text-xs px-5 py-3 rounded-xl hover:bg-brand-darkEmerald transition-colors">
+                            Explorar Productos
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            footer.classList.remove('hidden');
+
+            container.innerHTML = detailedItems.map(item => `
+                <div class="flex items-center justify-between gap-3 bg-slate-50 p-3.5 rounded-2xl border border-slate-200/70">
+                    <div class="flex items-center gap-3 min-w-0">
+                        <div class="w-11 h-11 rounded-xl bg-white border border-slate-100 flex items-center justify-center text-2xl shrink-0">
+                            ${item.emoji}
+                        </div>
+                        <div class="min-w-0">
+                            <h4 class="font-bold text-sm text-brand-navy truncate">${item.name}</h4>
+                            <p class="text-xs text-slate-500">${formatMXN(item.price)} c/u</p>
+                            <p class="text-xs font-extrabold text-brand-emerald mt-0.5">${formatMXN(item.itemTotal)}</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" onclick="updateQuantity(${item.id}, -1)" aria-label="Disminuir cantidad" class="w-8 h-8 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 font-bold text-slate-700 flex items-center justify-center transition-colors">
+                            −
+                        </button>
+                        <span class="w-6 text-center font-bold text-sm text-brand-navy">${item.quantity}</span>
+                        <button type="button" onclick="updateQuantity(${item.id}, 1)" aria-label="Aumentar cantidad" class="w-8 h-8 rounded-xl bg-brand-emerald text-white hover:bg-brand-darkEmerald font-bold flex items-center justify-center transition-colors">
+                            +
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+
+            document.getElementById('cart-subtotal').textContent = formatMXN(subtotal);
+            document.getElementById('cart-shipping').textContent = shipping === 0 ? 'GRATIS' : formatMXN(shipping);
+            document.getElementById('cart-total').textContent = formatMXN(total);
+        }
+
+        // GENERADOR DE FOLIO ÚNICO Y MENSAJE DE PEDIDO
+        function generateOrderFolio() {
+            const randomNum = Math.floor(1000 + Math.random() * 9000);
+            return `L28-${randomNum}`;
+        }
+
+        function getCustomerCheckoutData() {
+            return {
+                customerName: document.getElementById('order-customer-name').value.trim(),
+                customerPhone: document.getElementById('order-customer-phone').value.trim(),
+                address: document.getElementById('order-address').value.trim(),
+                paymentMethod: document.getElementById('order-payment-method').value,
+                notes: document.getElementById('order-notes').value.trim()
+            };
+        }
+
+        function buildOrderMessage(folio) {
+            const { detailedItems, subtotal, shipping, total } = getCartSummary();
+            const { customerName, customerPhone, address, paymentMethod, notes } = getCustomerCheckoutData();
+
+            let msg = `¡Hola *Tienda La 28*! 👋 Quisiera hacer el siguiente pedido:\n\n`;
+            if (folio) msg += `🧾 *Folio:* ${folio}\n`;
+            if (customerName) msg += `👤 *Cliente:* ${customerName}\n`;
+            if (customerPhone) msg += `📞 *Teléfono:* ${customerPhone}\n`;
+            if (address) msg += `📍 *Dirección:* ${address} (Col. 28 de Mayo)\n`;
+            msg += `💳 *Pago:* ${paymentMethod}\n`;
+            if (notes) msg += `📝 *Notas:* ${notes}\n`;
+            msg += `\n*Productos:*\n`;
+
+            detailedItems.forEach(item => {
+                msg += `• ${item.quantity}x ${item.name} (${formatMXN(item.price)} c/u) — ${formatMXN(item.itemTotal)}\n`;
+            });
+
+            msg += `\n*Subtotal:* ${formatMXN(subtotal)}`;
+            msg += `\n*Envío:* ${shipping === 0 ? 'GRATIS' : formatMXN(shipping)}`;
+            msg += `\n💰 *TOTAL ESTIMADO: ${formatMXN(total)}*\n\n¡Muchas gracias!`;
+
+            return msg;
+        }
+
+        // ENVÍO DE PEDIDO POR CORREO ELECTRÓNICO (WEB3FORMS API)
+        async function submitOrderEmail(event) {
+            event.preventDefault();
+
+            const { detailedItems, subtotal, shipping, total } = getCartSummary();
+            if (detailedItems.length === 0) {
+                showToast('Tu carrito está vacío');
+                return;
+            }
+
+            const { customerName, customerPhone, address, paymentMethod, notes } = getCustomerCheckoutData();
+            const folio = generateOrderFolio();
+
+            const submitBtn = document.getElementById('submit-email-btn');
+            const submitIcon = document.getElementById('submit-email-icon');
+            const submitSpinner = document.getElementById('submit-email-spinner');
+            const submitText = document.getElementById('submit-email-text');
+
+            submitBtn.disabled = true;
+            submitIcon.classList.add('hidden');
+            submitSpinner.classList.remove('hidden');
+            submitText.textContent = 'Enviando pedido...';
+
+            const itemsListText = detailedItems.map(item =>
+                `- ${item.quantity}x ${item.name} (${formatMXN(item.price)} c/u) = ${formatMXN(item.itemTotal)}`
+            ).join('\n');
+
+            const fullEmailContent = [
+                `NUEVO PEDIDO EN TIENDA "LA 28" - COL. 28 DE MAYO`,
+                `==================================================`,
+                `Folio: ${folio}`,
+                `Fecha: ${new Date().toLocaleString('es-MX')}`,
+                ``,
+                `DATOS DEL CLIENTE:`,
+                `Nombre: ${customerName}`,
+                `Teléfono / WhatsApp: ${customerPhone}`,
+                `Dirección: ${address}, Col. 28 de Mayo`,
+                `Método de Pago: ${paymentMethod}`,
+                `Notas: ${notes || 'Ninguna'}`,
+                ``,
+                `LISTA DE PRODUCTOS:`,
+                itemsListText,
+                ``,
+                `RESUMEN DE COBRO:`,
+                `Subtotal: ${formatMXN(subtotal)}`,
+                `Envío: ${shipping === 0 ? 'GRATIS' : formatMXN(shipping)}`,
+                `TOTAL A COBRAR: ${formatMXN(total)}`,
+                `==================================================`
+            ].join('\n');
+
+            const payload = {
+                access_key: STORE_CONFIG.web3formsAccessKey,
+                subject: `🛒 Nuevo Pedido ${folio} - Tienda La 28 (${customerName})`,
+                from_name: "Tienda La 28 - Web",
+                Folio: folio,
+                Cliente: customerName,
+                Telefono: customerPhone,
+                Direccion: `${address}, Col. 28 de Mayo`,
+                Metodo_Pago: paymentMethod,
+                Notas: notes || "Sin notas",
+                Total: formatMXN(total),
+                Detalle_Pedido: fullEmailContent
+            };
+
+            try {
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+
+                if (response.ok && result.success) {
+                    const summaryText = buildOrderMessage(folio);
+                    lastGeneratedOrderText = summaryText;
+
+                    toggleCart(false);
+
+                    document.getElementById('modal-icon').textContent = '🎉';
+                    document.getElementById('modal-title').textContent = `¡Pedido ${folio} Enviado!`;
+                    document.getElementById('modal-body').textContent = `¡Gracias, ${customerName}! Tu pedido ya llegó al correo de Tienda La 28 y comenzaremos a surtirlo de inmediato.`;
+
+                    const previewBox = document.getElementById('modal-order-preview');
+                    previewBox.textContent = summaryText;
+                    previewBox.classList.remove('hidden');
+                    document.getElementById('modal-copy-btn').classList.remove('hidden');
+                    document.getElementById('modal-whatsapp-btn').classList.remove('hidden');
+
+                    document.getElementById('custom-modal').classList.remove('hidden');
+                    document.getElementById('checkout-form').reset();
+                    clearCart(true);
+                } else {
+                    throw new Error(result.message || 'No se pudo enviar el pedido');
+                }
+            } catch (error) {
+                console.error('Error al enviar pedido:', error);
+                const fallbackText = buildOrderMessage(folio);
+                lastGeneratedOrderText = fallbackText;
+
+                document.getElementById('modal-icon').textContent = '⚠️';
+                document.getElementById('modal-title').textContent = 'Problema al enviar correo';
+                document.getElementById('modal-body').textContent = 'Hubo un detalle de red al enviar el correo, pero puedes enviarnos tu pedido directo por WhatsApp con un clic:';
+                
+                const previewBox = document.getElementById('modal-order-preview');
+                previewBox.textContent = fallbackText;
+                previewBox.classList.remove('hidden');
+                document.getElementById('modal-copy-btn').classList.remove('hidden');
+                document.getElementById('modal-whatsapp-btn').classList.remove('hidden');
+                document.getElementById('custom-modal').classList.remove('hidden');
+            } finally {
+                submitBtn.disabled = false;
+                submitIcon.classList.remove('hidden');
+                submitSpinner.classList.add('hidden');
+                submitText.textContent = 'Enviar Pedido por Correo';
+            }
+        }
+
+        function sendOrderWhatsApp() {
+            const folio = generateOrderFolio();
+            const message = buildOrderMessage(folio);
+            lastGeneratedOrderText = message;
+            const whatsappUrl = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        function openLastOrderWhatsApp() {
+            if (!lastGeneratedOrderText) return;
+            const whatsappUrl = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(lastGeneratedOrderText)}`;
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        function copyOrderText() {
+            if (!lastGeneratedOrderText) return;
+            const textarea = document.createElement('textarea');
+            textarea.value = lastGeneratedOrderText;
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast('Resumen copiado al portapapeles');
+            } catch (err) {
+                showToast('No se pudo copiar');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // MANEJO DE FORMULARIO DE CONTACTO Y PEDIDOS ESPECIALES (WEB3FORMS)
+        async function handleContactSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            const btn = document.getElementById('contact-submit-btn');
+            const btnText = document.getElementById('contact-submit-text');
+
+            const name = document.getElementById('contact-name').value.trim();
+            const phone = document.getElementById('contact-phone').value.trim();
+            const subject = document.getElementById('contact-subject').value;
+            const message = document.getElementById('contact-message').value.trim();
+
+            btn.disabled = true;
+            btnText.textContent = 'Enviando mensaje...';
+
+            try {
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        access_key: STORE_CONFIG.web3formsAccessKey,
+                        subject: `📩 Consulta Web (${subject}) - ${name}`,
+                        from_name: "Tienda La 28 - Contacto Web",
+                        Nombre: name,
+                        Telefono: phone,
+                        Motivo: subject,
+                        Mensaje: message
+                    })
+                });
+
+                const result = await response.json();
+
+                if (response.ok && result.success) {
+                    document.getElementById('modal-icon').textContent = '✉️';
+                    document.getElementById('modal-title').textContent = `¡Gracias, ${name}!`;
+                    document.getElementById('modal-body').textContent = 'Hemos recibido tu mensaje por correo en Tienda La 28. Te responderemos muy pronto.';
+                    document.getElementById('modal-order-preview').classList.add('hidden');
+                    document.getElementById('modal-copy-btn').classList.add('hidden');
+                    document.getElementById('modal-whatsapp-btn').classList.add('hidden');
+                    document.getElementById('custom-modal').classList.remove('hidden');
+                    form.reset();
+                } else {
+                    throw new Error('Error en el envío');
+                }
+            } catch (error) {
+                showToast('No se pudo enviar el mensaje. Intenta de nuevo.');
+            } finally {
+                btn.disabled = false;
+                btnText.textContent = 'Enviar Mensaje por Correo';
+            }
+        }
+
+        // CONTROLES DE INTERFAZ (DRAWER, MENÚ MÓVIL, MODAL, TOAST)
+        function toggleCart(open) {
+            const drawer = document.getElementById('cart-drawer');
+            const backdrop = document.getElementById('cart-drawer-backdrop');
+            if (!drawer || !backdrop) return;
+
+            if (open) {
+                backdrop.classList.remove('hidden');
+                setTimeout(() => {
+                    drawer.classList.remove('translate-x-full');
+                }, 10);
+                document.body.style.overflow = 'hidden';
+            } else {
+                drawer.classList.add('translate-x-full');
+                setTimeout(() => {
+                    backdrop.classList.add('hidden');
+                }, 300);
+                document.body.style.overflow = '';
+            }
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('menu-icon-open');
+            const iconClose = document.getElementById('menu-icon-close');
+            if (!menu) return;
+
+            const isHidden = menu.classList.contains('hidden');
+            if (isHidden) {
+                menu.classList.remove('hidden');
+                iconOpen.classList.add('hidden');
+                iconClose.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            }
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('custom-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            const toastMsg = document.getElementById('toast-message');
+            if (!toast || !toastMsg) return;
+
+            toastMsg.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-4');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-4');
+            }, 2500);
+        }
+
+        // INICIALIZACIÓN INMEDIATA AL CARGAR EL DOM
+        document.addEventListener('DOMContentLoaded', () => {
+            loadCartFromStorage();
+            renderOffers();
+            renderCategoryButtons();
+            renderProducts();
+            updateCartUI();
+        });
+    </script>
+</body>
+</html>
